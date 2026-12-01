@@ -1,6 +1,8 @@
 # Kopler BTC Race 24h — Hysteresis Trend Bot
 
-![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Kopler12/kopler-btc-race-24h-20261201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Kopler12/kopler-btc-race-24h-20261201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A Python bot that trades Coinbase Wrapped BTC (cbBTC) against USDC, minute by
 minute, in a replay of its Orca Whirlpool prices — built for the
